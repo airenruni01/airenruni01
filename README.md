@@ -20,5 +20,5 @@ I build small, sharp tools for Android and for the network layer underneath it �
 <br>
 
 <p align="center">
-  <sub><a href="https://github.com/airenruni01">airenruni01</a> &nbsp;·&nbsp; build &nbsp;·&nbsp; ship &nbsp;·&nbsp; fix</sub>
+  <sub><a href="https://github.com/airenruni01">airenruni01</a></sub>
 </p>
