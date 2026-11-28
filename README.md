@@ -17,12 +17,6 @@ I build small, sharp tools for Android and for the network layer underneath it �
   3) 直接删掉这一节，我的布局里它不是必需的。
 -->
 
-## ▍ Elsewhere
-
-[![Releases](https://img.shields.io/badge/Releases-ITProxy_releases-6366F1?style=flat-square&labelColor=0B0D12&logo=github&logoColor=white)](https://github.com/airenruni01/ITProxy-releases/releases)
-[![Feedback](https://img.shields.io/badge/Feedback-open_an_issue-22D3EE?style=flat-square&labelColor=0B0D12&logo=github&logoColor=white)](https://github.com/airenruni01/ITProxy-releases/issues)
-[![RSS](https://img.shields.io/badge/Feed-releases.atom-F26522?style=flat-square&labelColor=0B0D12&logo=rss&logoColor=white)](https://github.com/airenruni01/ITProxy-releases/releases.atom)
-
 <br>
 
 <p align="center">
