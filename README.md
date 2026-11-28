@@ -6,25 +6,6 @@
 
 I build small, sharp tools for Android and for the network layer underneath it — versioned, signed, and released in the open. Most of what lives here is **ITProxy**; the rest of my time goes into AI coding agents, filing the bugs that keep them from being genuinely useful.
 
-## ▍ Building
-
-<table>
-<tr>
-<td width="104" valign="top"><img src="https://raw.githubusercontent.com/airenruni01/airenruni01/main/assets/icon-itproxy.svg" width="80" height="80" alt="ITProxy"></td>
-<td valign="top">
-<p><strong>ITProxy</strong> &nbsp;·&nbsp; Android network proxy client</p>
-<p>Signed APKs, versioned and published through GitHub Releases.<br><code>arm64-v8a</code> and <code>universal</code> builds — no store, no account.</p>
-<p><a href="https://github.com/airenruni01/ITProxy-releases/releases/latest"><img src="https://img.shields.io/github/v/release/airenruni01/ITProxy-releases?style=flat-square&label=latest&color=6366F1&labelColor=0B0D12" alt="latest release"></a>
-<a href="https://github.com/airenruni01/ITProxy-releases/releases"><img src="https://img.shields.io/github/downloads/airenruni01/ITProxy-releases/total?style=flat-square&label=downloads&color=22D3EE&labelColor=0B0D12" alt="downloads"></a>
-<a href="https://github.com/airenruni01/ITProxy-releases/releases/latest"><img src="https://img.shields.io/badge/platform-Android-3DDC84?style=flat-square&labelColor=0B0D12&logo=android&logoColor=3DDC84" alt="platform"></a></p>
-</td>
-<td valign="middle" align="right" width="200">
-<p><a href="https://github.com/airenruni01/ITProxy-releases/releases/latest"><strong>↓&nbsp;&nbsp;Latest APK</strong></a></p>
-<p><sub>direct download<br>from Releases</sub></p>
-</td>
-</tr>
-</table>
-
 ## ▍ Focus
 
 ![Android](https://img.shields.io/badge/-Android-3DDC84?style=flat-square&labelColor=0B0D12&logo=android&logoColor=white)
