@@ -4,20 +4,7 @@
   <img src="https://raw.githubusercontent.com/airenruni01/airenruni01/main/assets/banner-dark.svg" alt="airenruni01 — Android · network tooling · AI-assisted shipping" width="100%">
 </picture>
 
-## ▍ Focus
-
-![Android](https://img.shields.io/badge/-Android-3DDC84?style=flat-square&labelColor=0B0D12&logo=android&logoColor=white)
-![Networking](https://img.shields.io/badge/-Networking-22D3EE?style=flat-square&labelColor=0B0D12)
-![Release%20Engineering](https://img.shields.io/badge/-Release%20Engineering-6366F1?style=flat-square&labelColor=0B0D12)
-![AI%20Coding%20Agents](https://img.shields.io/badge/-AI%20Coding%20Agents-A78BFA?style=flat-square&labelColor=0B0D12)
-
-<!--
-  有真实技术栈之后，把上面这几行换成你实际在用的（取消注释即可）：
-
-  ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-  ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-  ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
--->
+I build small, sharp tools for Android and for the network layer underneath it — versioned, signed, and released in the open. Most of what lives here is **ITProxy**; the rest of my time goes into AI coding agents, filing the bugs that keep them from being genuinely useful.
 
 ## ▍ Numbers
 
