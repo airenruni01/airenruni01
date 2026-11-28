@@ -4,8 +4,6 @@
   <img src="https://raw.githubusercontent.com/airenruni01/airenruni01/main/assets/banner-dark.svg" alt="airenruni01 — Android · network tooling · AI-assisted shipping" width="100%">
 </picture>
 
-I build small, sharp tools for Android and for the network layer underneath it — versioned, signed, and released in the open. Most of what lives here is **ITProxy**; the rest of my time goes into AI coding agents, filing the bugs that keep them from being genuinely useful.
-
 ## ▍ Focus
 
 ![Android](https://img.shields.io/badge/-Android-3DDC84?style=flat-square&labelColor=0B0D12&logo=android&logoColor=white)
