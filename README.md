@@ -1,12 +1,12 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/airenruni01/airenruni01/main/assets/banner-dark.svg?v=3">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/airenruni01/airenruni01/main/assets/banner-light.svg?v=3">
-  <img src="https://raw.githubusercontent.com/airenruni01/airenruni01/main/assets/banner-light.svg?v=3" alt="airenruni01 — Android · network tooling · AI-assisted shipping" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/airenruni01/airenruni01/main/assets/banner-dark-v2.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/airenruni01/airenruni01/main/assets/banner-light-v2.svg">
+  <img src="https://raw.githubusercontent.com/airenruni01/airenruni01/main/assets/banner-light-v2.svg" alt="airenruni01 — Android · network tooling · AI-assisted shipping" width="100%">
 </picture>
 
 ## ▍ Work
 
-| <a href="https://github.com/airenruni01/files"><img src="assets/project-files.svg?v=3" width="100%" alt="ITProxy — Android 加密传输安装包"></a> | <a href="https://github.com/airenruni01/airenruni01"><img src="assets/project-profile.svg?v=3" width="100%" alt="airenruni01 — 个人主页源码"></a> |
+| <a href="https://github.com/airenruni01/files"><img src="assets/project-files.svg" width="100%" alt="ITProxy — Android 加密传输安装包"></a> | <a href="https://github.com/airenruni01/airenruni01"><img src="assets/project-profile.svg" width="100%" alt="airenruni01 — 个人主页源码"></a> |
 | :--- | :--- |
 | <a href="https://github.com/airenruni01/files"><b>ITProxy</b></a> <sub>· Android · APK releases</sub><br>本机加密网络传输，防止中间人攻击与链路注入。<br><br><a href="https://github.com/airenruni01/files/releases/latest"><img src="https://img.shields.io/github/v/release/airenruni01/files?style=flat-square&label=latest&color=6366F1&labelColor=0B0D12" alt="latest release"></a> <a href="https://github.com/airenruni01/files/releases"><img src="https://img.shields.io/github/downloads/airenruni01/files/total?style=flat-square&label=downloads&color=22D3EE&labelColor=0B0D12" alt="downloads"></a> | <a href="https://github.com/airenruni01/airenruni01"><b>airenruni01</b></a> <sub>· Profile</sub><br>这份主页的源码：手写 SVG，深浅色自适应。<br><br><sub><a href="https://github.com/airenruni01/airenruni01">查看源码 →</a></sub> |
 
